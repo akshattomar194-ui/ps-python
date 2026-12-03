@@ -1,8 +1,8 @@
-#Sum of the digits of the number 
+# Sum of the digits of the number 
 # n=int(input("Enter the number="))
 # total=0
-# for i in range(1,n+1):
-#     total+=i
+# for i in str(n):
+#     total+=int(i)
 # print(total)
 
 
@@ -17,7 +17,6 @@
       
 #Count uppercase and lower case letter 
 # str=input("Enter the string=")
-# s=str.split
 # upp=0
 # low=0
 # for i in str:
@@ -31,16 +30,16 @@
 # n=int(input("Enter the number="))
 # odd=0
 # even=0
-# for i in range(1,n+1):
-#     if i%2==0:
+# for i in str(n):
+#     if int(i)%2==0:
 #         odd+=1
 #     else:
 #         even+=1
-# print(f"even are{even } and odd are{odd}")
+# print(f"even are {even } and odd are {odd}")
 
 #print a reversed string 
 # str=input("Enter the string=")
-# for i in (-1,len(str),-1):
+# for i in range(len(str)-1,-1,-1):
 #     print(str[i])
 
 #Print the numbers that have only 3 factors 
@@ -50,9 +49,10 @@
 #     if n%i==0:
 #         fact+=1
 
-#     if fact==3:
-#         print("The number have three factors ")
-#         break
+# if fact==3:
+#     print("The number have three factors ")
+    
+
 # else:
 #     print("The number does not have three factors")
         
@@ -69,14 +69,14 @@
 # else:
 #     print("It is not an armstrong number")
 
-#Find all the factors of  a numbe r
+#Find all the factors of  a number
 # n=int(input("ENter the number="))
 # for i in range(1,n+1):
 #     if n%i==0:
 #         print(i)
 
 # #Factors of a number in range
-# n=int(input("ENter the number="))
+# n=int(input("Enter the number ="))
 # a=int(input("Enter the range ="))
 # for i in range(1,a+1):
 #     if n%i==0:
@@ -138,6 +138,55 @@
 #     for j in range(i):
 #         print("*",end="")
 #     print()
+#Or
+n=5
+# for i in range(n,-1/0/1,-1):
+#     for j in range(n,n-i+1,-1):
+#         print("*",end="")
+#     print()
 
 #Anagrams
 #Pallindrome number
+# n=(input("Enter the number="))
+# s=str(n)
+# if n==n[::-1]:
+#     print("pal")
+# else:
+#     print("not")
+# rev=""
+# for i in range(len(s)-1,-1,-1):
+#     rev+=s[i]
+# if int(n)==int(rev):
+#     print("palindrome")
+# else:
+#     print("not")
+
+
+#Anagram
+name1="eat"
+name2="ate"
+if (sorted(name1))==sorted(name2):
+    print("yes")
+else:
+    print("no")
+# dic={}
+# for i in name1:
+#     if i in dic:
+#         dic[i]+=1
+#     else:
+#         dic[i]=1
+# # print(dic)
+# dic2={}
+# for j in name2:
+#     if j in dic2:
+#         dic2[j]+=1
+#     else:
+#         dic2[j]=1
+# print(dic2)
+# for i in dic:
+#     if i in dic2:
+#        if dic[i]!=dic2[i]:
+#            print("not")
+#            break
+# else:
+#     print("yes")

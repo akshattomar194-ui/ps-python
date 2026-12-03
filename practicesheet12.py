@@ -98,9 +98,17 @@
 # Example:
 # Input: 12341
 # Output: Same
-n=int(input("Enter the numebr="))
-s=str(n)
-if s[0]==s[-1]:
-    print("same")
-else:
-    print("not same")
+# n=int(input("Enter the numebr="))
+# s=str(n)
+# if s[0]==s[-1]:
+#     print("same")
+# else:
+#     print("not same")
+
+# s=str(n)
+# for i in s:
+#     if s[0]==s[-1]:
+#         print("Equal first and the last digit")
+#         break
+# else:
+#     print("First and last digit are not equal")
